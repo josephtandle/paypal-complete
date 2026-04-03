@@ -1,0 +1,17 @@
+name: paypal-complete
+display_name: "PayPal Complete"
+description: "Complete PayPal MCP server. Create orders, process payments, manage invoices, handle subscriptions, send payouts, and resolve disputes — all from your AI assistant."
+tagline: "Stop manually processing PayPal payments and payouts."
+version: 1
+runtime: typescript
+env:
+  - name: PAYPAL_CLIENT_ID
+    description: PayPal app client ID
+    required: true
+  - name: PAYPAL_CLIENT_SECRET
+    description: PayPal app client secret
+    required: true
+  - name: PAYPAL_ENV
+    description: "Environment: sandbox or live"
+    required: true
+tags: [paypal, payments, invoicing, subscriptions, payouts, ecommerce, finance]
